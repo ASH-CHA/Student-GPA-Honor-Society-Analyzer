@@ -1,0 +1,7 @@
+Brown William 210 230 Junior
+Jones Sally 42 95 Senior
+Davis,Emily 3 12 Junior
+Williams,Michael 27 85 Freshman
+Smith,John 45 150 Masters
+Taylor,Alice 30 105 Masters
+Clark,David 47 62 Sophomore
